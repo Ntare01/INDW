@@ -283,6 +283,22 @@ h1, h2, h3, h4 {
   }
 }
 
+/* Mobile: visually enlarge the logo without changing header height */
+@media (max-width: 899px) {
+  .logo img {
+    /* keep the same layout height but scale the visual size */
+    height: 56px; /* unchanged */
+    transform-origin: left center;
+    transform: scale(1.28);
+    transition: transform 220ms var(--ease);
+    /* ensure the scaled image doesn't push layout */
+    display: block;
+    will-change: transform;
+  }
+  /* allow overflow visible so the scaled logo can extend visually without clipping */
+  .header-inner { overflow: visible; }
+}
+
 /* ==========================================================================
    HERO
    ========================================================================== */
