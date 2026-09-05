@@ -274,6 +274,15 @@ h1, h2, h3, h4 {
   body { padding-bottom: calc(var(--tab-height) + 10px); }
 }
 
+/* Mobile-only: make the top navbar a sheer/semi-transparent brown for better contrast */
+@media (max-width: 899px) {
+  .site-header {
+    background: rgba(107, 66, 38, 0.18) !important;
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(36, 19, 7, 0.12);
+  }
+}
+
 /* ==========================================================================
    HERO
    ========================================================================== */
