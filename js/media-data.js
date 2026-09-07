@@ -31,80 +31,68 @@
 
 const MEDIA_ITEMS = [
 
-  {
+    {
     type: "image",
-    src: "assets/media/pic3.jpg",
-    caption: "Decorative stage elements",
-    category: "behind-the-scenes",
-  },
-
-  {
-    type: "image",
-    src: "assets/media/pic44.JPG",
-    caption: "Photo — crowd engagement",
-    category: "community",
-  },  
-
-  {
-    type: "image",
-    src: "assets/media/pic1.jpeg",
-    caption: "Photo — community moment",
-    category: "community",
-  },
-
-  {
-    type: "image",
-    src: "assets/media/pic7.jpg",
-    caption: "Photo — performers",
-    category: "performance",
-  },
-
-  
-  {
-    type: "image",
-    src: "assets/media/pic34.JPG",
-    caption: "Photo — craftwork",
-    category: "behind-the-scenes",
-  }, 
-
-  {
-    type: "image",
-    src: "assets/media/pic23.jpg",
-    caption: "Photo — stage lights",
-    category: "behind-the-scenes",
-  },
-
-  {
-    type: "image",
-    src: "assets/media/pic43.JPG",
+    src: "assets/media/pic2.jpeg",
     caption: "Photo — rehearsal note",
     category: "workshop",
   },
 
   {
     type: "image",
-    src: "assets/media/pic48.JPG",
-    caption: "Photo — soundcheck",
+    src: "assets/media/pic3.jpeg",
+    caption: "Photo — craftwork",
     category: "behind-the-scenes",
-  },
+  }, 
+
   {
     type: "image",
-    src: "assets/media/pic49.JPG",
-    caption: "Photo — celebration",
+    src: "assets/media/pic6.jpeg",
+    caption: "Photo — stage lights",
+    category: "behind-the-scenes",
+  },
+{
+    type: "media",
+    src: "assets/media/vid1.mp4",
+    thumbnail: "assets/media/vid1-thumb.jpg",
+    caption: "Video — performance clip",
+    category: "performance",
+  },
+
+  {
+    type: "media",
+    src: "assets/media/vid2.mp4",
+    thumbnail: "assets/media/vid2-thumb.jpg",
+    caption: "Video — rehearsal clip",
+    category: "workshop",
+  },
+
+  {
+    type: "media",
+    src: "assets/media/vid3.mp4",
+    thumbnail: "assets/media/vid3-thumb.jpg",
+    caption: "Video — community event clip",
     category: "community",
   },
 
   {
     type: "image",
-    src: "assets/media/pic51.JPG",
-    caption: "Photo — show moment",
-    category: "performance",
+    src: "assets/media/pic49.JPG",
+    caption: "Photo — soundcheck",
+    category: "behind-the-scenes",
   },
   {
     type: "image",
-    src: "assets/media/pic52.JPG",
-    caption: "Photo — costume detail",
-    category: "behind-the-scenes",
+    src: "assets/media/pic34.JPG",
+    caption: "Photo — celebration",
+    category: "community",
   },
+    {
+    type: "image",
+    src: "assets/media/pic43.JPG",
+    caption: "Photo — celebration",
+    category: "community",
+  },
+
 
 ]
