@@ -33,7 +33,7 @@ const MEDIA_ITEMS = [
 
     {
     type: "image",
-    src: "assets/media/pic2.jpeg",
+    src: "assets/media/pic48.JPG",
     caption: "Photo — rehearsal note",
     category: "workshop",
   },
@@ -77,22 +77,21 @@ const MEDIA_ITEMS = [
 
   {
     type: "image",
-    src: "assets/media/pic49.JPG",
+    src: "assets/media/pic20.JPG",
     caption: "Photo — soundcheck",
     category: "behind-the-scenes",
   },
   {
     type: "image",
-    src: "assets/media/pic34.JPG",
+    src: "assets/media/pic2.jpeg",
     caption: "Photo — celebration",
     category: "community",
   },
     {
     type: "image",
-    src: "assets/media/pic43.JPG",
+    src: "assets/media/pic49.JPG",
     caption: "Photo — celebration",
     category: "community",
   },
-
 
 ]
