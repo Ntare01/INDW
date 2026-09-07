@@ -77,7 +77,7 @@ const MEDIA_ITEMS = [
 
   {
     type: "image",
-    src: "assets/media/pic20.JPG",
+    src: "assets/media/pic20.jpg",
     caption: "Photo — soundcheck",
     category: "behind-the-scenes",
   },
