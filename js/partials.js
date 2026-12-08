@@ -30,8 +30,8 @@ function signalPartialsReady() {
       icon: '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a4 4 0 0 1 8 0v2"/>' },
     { href: "media.html", label: "Media",
       icon: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M9 9l6 3-6 3V9z" fill="currentColor" stroke="none"/>' },
-    { href: "events.html", label: "Events",
-      icon: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/>' },
+    // { href: "events.html", label: "Events",
+    //   icon: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/>' },
     { href: "contact.html", label: "Contact",
       icon: '<path d="M3 6l9 7 9-7"/><rect x="3" y="5" width="18" height="14" rx="2"/>' },
   ];
@@ -61,9 +61,9 @@ function signalPartialsReady() {
       <div class="header-inner">
         <a href="index.html" class="logo"><img src="assets/images/logo.png" alt="Indinzi Cultural Troupe"></a>
         <nav class="nav-desktop" aria-label="Primary">${desktopLinks}</nav>
-        <div class="header-cta">
+        <!-- <div class="header-cta">
           <a href="events.html" class="btn btn-outline" style="padding:10px 22px;">Upcoming Events</a>
-        </div>
+        </div> -->
       </div>
     </header>
     <nav class="tab-bar" aria-label="Primary mobile">
@@ -96,7 +96,7 @@ function signalPartialsReady() {
             <h5>Explore</h5>
             <a href="about.html">About Us</a>
             <a href="media.html">Media</a>
-            <a href="events.html">Events</a>
+            <!-- <a href="events.html">Events</a> -->
             <a href="contact.html">Contact</a>
           </div>
           <div class="footer-col">
